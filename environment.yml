@@ -1,0 +1,20 @@
+name: pdt
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - pyarrow
+  - matplotlib
+  - jupyter
+  - notebook
+  - joblib
+  - tqdm
+  - pytorch
+  - pip:
+      - gseapy

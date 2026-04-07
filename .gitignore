@@ -1,0 +1,48 @@
+
+---
+
+## `.gitignore`
+
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+conda-meta/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary / cache
+tmp/
+temp/
+.cache/
+
+# Raw data ignored by default
+data/raw/*
+!data/raw/README.md
+!data/raw/geo/
+!data/raw/msigdb/
+!data/raw/lincs/
+data/raw/geo/*
+data/raw/msigdb/*
+data/raw/lincs/*
+!data/raw/geo/.gitkeep
+!data/raw/msigdb/.gitkeep
+!data/raw/lincs/.gitkeep
