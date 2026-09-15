@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-08-03T11:52:51.125324+00:00",
+  "variants": [
+    "real_gate",
+    "no_gate",
+    "average_gate",
+    "shuffled_gate"
+  ],
+  "outer_splits": 5,
+  "inner_splits": 4,
+  "calibration_splits": 4,
+  "random_state": 42,
+  "full_search": false,
+  "elapsed_minutes": 1.4596487641334535,
+  "warning": "Observed-pair nested-CV performance alone does not establish gate superiority. Complete 24C\u201324E."
+}

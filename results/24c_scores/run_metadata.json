@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-08-03T12:00:19.240563+00:00",
+  "variants": [
+    "real_gate",
+    "no_gate",
+    "average_gate",
+    "shuffled_gate"
+  ],
+  "patients": 987,
+  "drugs": 3738,
+  "pairs_per_variant": 3689406,
+  "elapsed_minutes": 1.0386220852533976
+}

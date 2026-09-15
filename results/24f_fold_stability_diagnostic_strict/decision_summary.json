@@ -1,0 +1,42 @@
+{
+  "real_nonzero_effective_coefficients_by_fold": [
+    6,
+    50,
+    9,
+    4,
+    12
+  ],
+  "real_effective_l1_by_fold": [
+    0.20098924119710995,
+    3.208909993776029,
+    0.985511988599143,
+    0.09945434771659795,
+    1.404835156088624
+  ],
+  "real_calibrator_slopes_by_fold": [
+    0.9374414736966218,
+    0.7944580863009237,
+    0.8885220278334388,
+    0.9999576398901395,
+    0.858253579847451
+  ],
+  "real_protocol_auc_calibrated_by_fold": [
+    0.45849802371541504,
+    0.652,
+    0.5703346568349404,
+    0.5818260120585702,
+    0.532280701754386
+  ],
+  "real_all_tied_patients_calibrated_by_fold": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "real_leave_one_fold_out_auc_min": 0.5234707574304889,
+  "real_leave_one_fold_out_auc_max": 0.5821678321678321,
+  "reproduction_max_abs_error": 2.9802304402082314e-08,
+  "diagnostic_only": true,
+  "used_to_modify_frozen_model": false
+}

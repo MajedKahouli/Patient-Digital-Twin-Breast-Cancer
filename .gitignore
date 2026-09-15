@@ -1,0 +1,10 @@
+﻿data/
+*.parquet
+*.joblib
+*.pkl
+*.pickle
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.DS_Store

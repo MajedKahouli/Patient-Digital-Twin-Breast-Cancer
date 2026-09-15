@@ -1,0 +1,88 @@
+{
+  "created_utc": "2026-08-27T14:43:05.127541+00:00",
+  "purpose": "Strict OOF full-library scoring for the original PDT patient-drug transition-reversal gate.",
+  "input_dir": "results\\gating\\drug_aware_utility\\24_final_gate_ablation\\24a_tables",
+  "patients": "data\\processed\\frozen\\pdt_primary_987_with_obsdrug.parquet",
+  "lincs": "data\\processed\\lincs\\lincs_delta_theta_hallmark_by_drug_ALL24h_minsigs20.parquet",
+  "fold_assignments_source": "results\\gating\\drug_aware_utility\\24_v0_final_gate_ablation\\24d_oof_full_library\\fold_assignments.csv",
+  "fold_assignments_sha256": "39701e465ab68cebdd5ccab9566864dd54a968eedd4ef40e6d58965bc7d6d381",
+  "outdir": "results\\gating\\drug_aware_utility\\24_final_gate_ablation\\24d_oof_full_library_strict",
+  "variants": [
+    "real_gate",
+    "shuffled_gate",
+    "average_gate",
+    "no_gate"
+  ],
+  "observed_patients": 624,
+  "frozen_cohort_patients": 987,
+  "candidate_drugs": 3738,
+  "hallmarks": 50,
+  "feature_count": 132,
+  "feature_blocks": {
+    "CLIN": 32,
+    "THETA": 50,
+    "EFFECTIVE_DELTA": 50
+  },
+  "label_column": "pcr_binary",
+  "model_family": "elastic_net",
+  "inner_splits": 4,
+  "calibration_splits": 4,
+  "random_state": 42,
+  "full_search": false,
+  "original_pdt_trg": {
+    "gate_alpha": 0.75,
+    "gate_tau": 0.75,
+    "gate_min": 0.25,
+    "gate_max": 1.75,
+    "transition_alpha": 1.0,
+    "patient_specific": true,
+    "drug_specific": true,
+    "formula": "clip(1 + gate_alpha*tanh((-z_theta*z_delta)/gate_tau), gate_min, gate_max)"
+  },
+  "controls": {
+    "real_gate": "own patient z_theta with each candidate z_delta",
+    "shuffled_gate": "fixed donor-patient z_theta reassignment from original 24A",
+    "average_gate": "drug/pathway gate averaged over all 987 patients in original 24A",
+    "no_gate": "all gate values equal 1"
+  },
+  "reconstruction_tolerance": 1e-05,
+  "reconstruction_check": [
+    {
+      "variant": "real_gate",
+      "observed_rows_checked": 624,
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0,
+      "tolerance": 1e-05,
+      "status": "PASS"
+    },
+    {
+      "variant": "shuffled_gate",
+      "observed_rows_checked": 624,
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0,
+      "tolerance": 1e-05,
+      "status": "PASS"
+    },
+    {
+      "variant": "average_gate",
+      "observed_rows_checked": 624,
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0,
+      "tolerance": 1e-05,
+      "status": "PASS"
+    },
+    {
+      "variant": "no_gate",
+      "observed_rows_checked": 624,
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0,
+      "tolerance": 1e-05,
+      "status": "PASS"
+    }
+  ],
+  "fair_comparison_rule": "Exact corrected-V0 patient-to-outer-fold assignments reused; no new outer split generated.",
+  "clinical_evaluation_rule": "Use these OOF rankings, not the all-624 final-model full-library scores, for primary exact-drug and protocol clinical coherence.",
+  "v0_branch_modified": false,
+  "legacy_pdt_final_scores_modified": false,
+  "elapsed_seconds": 134.3342752456665
+}

@@ -1,0 +1,34 @@
+{
+  "created_utc": "2026-08-27T14:51:03.702239+00:00",
+  "script": "24e_pdt_trg_oof_clinical_coherence_final.py",
+  "score_dir": "results\\gating\\drug_aware_utility\\24_final_gate_ablation\\24d_oof_full_library_strict",
+  "patients": "data\\processed\\frozen\\pdt_primary_987_with_obsdrug.parquet",
+  "outdir": "results\\gating\\drug_aware_utility\\24_final_gate_ablation\\24e_oof_clinical_coherence_strict",
+  "variants": [
+    "real_gate",
+    "shuffled_gate",
+    "average_gate",
+    "no_gate"
+  ],
+  "top_ks": [
+    10,
+    25,
+    50,
+    100,
+    200,
+    500
+  ],
+  "n_permutations": 2000,
+  "n_bootstrap": 2000,
+  "seed": 20260820,
+  "rank_definition": "Exact-score tie-aware mid-rank descending; lower rank is better. Worst tie-rank retained as conservative diagnostic.",
+  "rank_percentile_definition": "(mid_rank - 1) / (n_drugs - 1); 0=best, 1=worst.",
+  "protocol_auc_definition": "AUROC of 1 - best_protocol_rank_percentile against pcr_binary.",
+  "exact_mapped_patients": 624,
+  "protocol_evaluable_patients": 624,
+  "candidate_drugs": 3738,
+  "strict_oof_only": true,
+  "uses_24c_final_model_scores": false,
+  "gate_architecture": "original_pdt_transition_reversal_gate",
+  "comparison_purpose": "Evaluate the original PDT-TRG under the same strict OOF clinical-coherence definitions used for corrected V0."
+}

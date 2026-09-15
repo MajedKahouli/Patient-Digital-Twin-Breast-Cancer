@@ -1,0 +1,5 @@
+variant,observed_rows_checked,max_abs_error,mean_abs_error,tolerance,status
+real_gate,624,0.0,0.0,1e-05,PASS
+shuffled_gate,624,0.0,0.0,1e-05,PASS
+average_gate,624,0.0,0.0,1e-05,PASS
+no_gate,624,0.0,0.0,1e-05,PASS

@@ -1,0 +1,24 @@
+{
+  "model": "C:\\Projects\\PDT\\results\\gating\\drug_aware_utility\\24_final_gate_ablation\\24b_models\\real_gate_elastic_net.joblib",
+  "configuration": "drug_aware_compact",
+  "features_total": 132,
+  "clinical_features": 32,
+  "theta_features": 50,
+  "effective_delta_features": 50,
+  "base_model_intercept": -0.2047835131017661,
+  "calibration_intercept": -0.7383204201682319,
+  "calibration_slope": 0.9864757425968858,
+  "max_base_logit_reconstruction_error": 6.661338147750939e-16,
+  "max_final_probability_reconstruction_error": 3.3306690738754696e-16,
+  "selected_patients": [
+    "961",
+    "929",
+    "603",
+    "403",
+    "233",
+    "104"
+  ],
+  "selected_patient_count": 6,
+  "top_drugs_per_patient": 5,
+  "bottom_drugs_per_patient": 2
+}
